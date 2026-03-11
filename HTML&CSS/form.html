@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>forms with css</title>
+        <link rel="stylesheet" href="form.css">
+    </head>
+    <body>
+        <fieldset>
+            <legend>REGESTRATION</legend>
+            <form name="regform">
+                <table>
+                    <tr>
+                        <td> 
+                            <label>FIRST NAME</label>
+                        </td>
+                        <td>
+                            <input type="text" name="abc" placeholder="enter first name">
+                        </td>
+                        <td>
+                            <span>(***enter valid first name***)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> 
+                            <label>LAST NAME</label>
+                        </td>
+                        <td>
+                            <input type="text" name="abcd" placeholder="enter last name">
+                        </td>
+                        <td>
+                            <span>(***enter valid last name***)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> 
+                            <label>PASSWORD</label>
+                        </td>
+                        <td>
+                            <input type="password" name="abcd" placeholder="enter the password">
+                        </td>
+                        <td>
+                            <span>(***enter valid password***)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> 
+                            <label>CONF PASSWORD</label>
+                        </td>
+                        <td>
+                            <input type="password" name="cpw" placeholder="enter conf password">
+                        </td>
+                        <td>
+                            <span>(***password and conform password must be same***)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> 
+                            <label>E-MAIL</label>
+                        </td>
+                        <td>
+                            <input type="email" name="DEFG" placeholder="enter email">
+                        </td>
+                        <td>
+                            <span>(***enter valid email***)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>GENDER</label>
+                        </td>
+                        <td>
+                            <input type="radio" name="gender" value="male">Male
+                            <input type="radio" name="gender" value="female">Female
+                        </td>
+                        <td>
+                            <span>(****select gender****)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">
+                            <label>LANGUAGES</label>
+                        </td>
+                        <td>
+                            <input type="checkbox" name="language" value="c">c lang
+                            <input type="checkbox" name="language" value="c++">c++ lang
+                        </td>
+                        <td rowspan="2">
+                            <span>(***select at least one language***)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                             <input type="checkbox" name="language" value="java">java lang
+                              <input type="checkbox" name="language" value="python">python lang
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>COUNTRY</label>
+                        </td>
+                        <td>
+                            <select name="COUNTRY">
+                                <option value="">select country</option>
+                                <option value="ind">India</option>
+                                <option value="usa">usa</option>
+                                <option value="pak">pakisthan</option>
+                                <option value="japan">japan</option>
+                            </select>
+                        </td>
+                        <td>
+                            <span>(***select one country)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>DOB</label>
+                        </td>
+                        <td>
+                            <input type="date" name="dadfs">
+                        </td>
+                        <td>
+                            <span>(**enter valid DOB**)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>PREF TIME</label>
+                        </td>
+                        <td>
+                            <input type="time" name="p time">
+                        </td>
+                        <td>
+                            <span>(**enter valid time**)</span>
+                        </td>
+                    </tr>
+                      <tr>
+                        <td>
+                            <label>COLOR</label>
+                        </td>
+                        <td>
+                            <input type="color" name="fav color">
+                        </td>
+                        <td>
+                            <span>(**choose fav color**)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>RESUME</label>
+                        </td>
+                        <td>
+                            <input type="file" name="resume">
+                        </td>
+                        <td>
+                            <span>(**enter pdf format**)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ADDRESS</label>
+                        </td>
+                        <td>
+                            <textarea name="addr" cols="" rows="" ></textarea>
+                        </td>
+                        <td>
+                            <span>(***enter valid address***)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="submit" value="Register">
+                        </td>
+                        <td>
+                            <input type="reset" value="clear">
+                        </td>
+                    </tr>
+
+                </table>
+
+            </form>
+        </fieldset>
+    </body>
+</html>

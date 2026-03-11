@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>rwd</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            .parent{
+                height: 100vh;
+            }
+            .header{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .header>img{
+                width: 10vw;
+            }
+            .menu{
+                display: flex;
+                gap: 50px;
+            }
+            .menu>a{
+                text-decoration: none;
+                font-size: 20px;
+                color: black;
+            }
+            .menu>a:hover{
+                color: orange;
+            }
+            .main{
+                display: flex;
+                height: 100vh;
+                gap: 100px;
+            }
+            .image{
+                width: 50%;
+                height: 50%;
+                background-image: url(img3.jpeg);
+                background-size: cover;
+                background-position: center;
+                flex: 1;
+            }
+            .content{
+                font-size: 100px;
+                flex:1;
+            }
+            .footer{
+                display: flex;
+                justify-content: center;
+                gap: 100px;
+                font-size: 100px;
+                background-color: gray;
+            }
+
+            @media(max-width:556px){
+                .menu{
+                    display: none;
+                }
+                .header{
+                    justify-content: center;
+                }
+                .header>img{
+                    width: 20vw;
+                }
+                .content>p{
+                display: none;
+                }
+                .main{
+                    display: block;
+                }
+                
+
+            }   
+        </style>
+    </head>
+    <body>
+        <div class="parent">
+            <div class="header">
+                <img src="kits.jpg" alt="kits">
+                <div class="menu">
+                <a href="#">home</a>
+                <a href="#">about</a>
+                <a href="#">contact</a>
+                <a href="#">services</a>
+                </div>
+            </div>
+                <div class="main">
+                    <div class="image"></div>
+                    <div class="content">
+                        <h5>dell</h5>
+                        <p>price:100000</p>
+                        <P>1 tera bite</P>
+                        <p>INDIA</p>
+                    </div>                   
+                </div>
+                <div class="footer">
+                    <p>copyright@hyd</p>
+                    <i class="fa fa-facebook"></i>
+                    <i class="fa fa-instagram"></i>
+                    <i class="fa fa-youtube"></i>
+                    <i class="fa fa-linkedin"></i>
+                </div>
+            </div>
+
+        </div>
+    </body>
+</html>

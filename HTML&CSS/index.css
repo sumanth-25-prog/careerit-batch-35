@@ -1,0 +1,57 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.parent{
+    height: 100vh;
+}
+.header{
+    height: 15%;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.header>img{
+    width: 100px;
+
+}
+.menu{
+display: flex;
+margin: 20px;
+gap: 20px;
+}
+.menu>a{
+    font-size: 20px;
+    text-decoration: none;
+}
+.menu>a:hover{
+    color: aqua;
+}
+.main{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+.mobile{
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+}
+.mobile>img{
+    width: 20vw;
+}
+.footer{
+    display: flex;
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+    height: 10%;
+    margin-top: 10px;
+}

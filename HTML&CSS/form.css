@@ -1,0 +1,16 @@
+fieldset{
+    width: 60%;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 30px;
+    background: linear-gradient(180deg,pink,skyblue,gray);
+}
+legend{
+    background: linear-gradient(180deg,pink,skyblue,gray);
+    padding: 20px;
+    border-radius: 20px;
+}
+body{
+    border: 2px solid black;
+}
+

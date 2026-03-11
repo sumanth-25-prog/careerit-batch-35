@@ -1,0 +1,20 @@
+ol,ul{
+    background-color: orange;
+    width: 25%;
+    border: solid black;
+    display: inline-block;
+    margin: 20px;
+    border-radius: 30px;
+
+}
+li{
+    background-color: red;
+    padding: 20px;
+    border: solid white;
+    color: white;
+    border-radius: 20px;
+    margin: 20px;
+}
+li:hover{
+    background-color: rgb(214, 192, 255);
+}
